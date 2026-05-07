@@ -119,3 +119,6 @@ Con esta actividad aprendí que la Programación Orientada a Objetos permite org
 
 ### Sistema de Préstamos
 ![Prestamos](images/prestamos.png)
+
+
+.
