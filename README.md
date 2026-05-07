@@ -100,25 +100,22 @@ Con esta actividad aprendí que la Programación Orientada a Objetos permite org
 ## Capturas de ejecución
 
 ### Ejemplo Persona
-![Persona](images/persona.png)
+![Persona](images/persona.PNG)
 
 ### Ejemplo Producto
-![Producto](images/producto.png)
+![Producto](images/producto.PNG)
 
 ### Taller Estudiante
-![Estudiante](images/estudiante.png)
+![Estudiante](images/estudiante.PNG)
 
 ### Taller Vehículo
 ![Vehiculo](images/vehiculo.png)
 
 ### Cuenta Bancaria
-![Cuenta](images/cuenta.png)
+![Cuenta](images/cuenta.PNG)
 
 ### Producto Encapsulado
-![Producto Encapsulado](images/producto_encapsulado.png)
+![Producto Encapsulado](images/producto_encapsulado.PNG)
 
 ### Sistema de Préstamos
 ![Prestamos](images/prestamos.png)
-
-
-.
